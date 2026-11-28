@@ -1,8 +1,8 @@
 {
   "demo": {
-    "version": "2.2.2",
-    "url": "https://raw.githubusercontent.com/HYPER-50/stockview-updates/main/stockview-demo-2.2.2.bin",
-    "sha256": "1eabc9c950926949d08b484fa62db1ba416da44fd2bbfede752483255fd0589c",
-    "size": 5168928
+    "version": "2.2.3",
+    "url": "https://raw.githubusercontent.com/HYPER-50/stockview-updates/main/stockview-demo-2.2.3.bin",
+    "sha256": "e675ae56fd123e4f0858e992205e52caeb448145b8bea0509af6a8d7aeaae4d6",
+    "size": 5182240
   }
 }
