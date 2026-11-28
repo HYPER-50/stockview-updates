@@ -4,5 +4,11 @@
     "url": "https://raw.githubusercontent.com/HYPER-50/stockview-updates/main/stockview-demo-2.2.3.bin",
     "sha256": "e675ae56fd123e4f0858e992205e52caeb448145b8bea0509af6a8d7aeaae4d6",
     "size": 5182240
+  },
+  "product": {
+    "version": "2.2.3",
+    "url": "https://raw.githubusercontent.com/HYPER-50/stockview-updates/main/stockview-product-2.2.3.bin",
+    "sha256": "cd7d60039773a544ff3358e2a3a9b31cf29d860f2709a8a72951f4adb5713a1e",
+    "size": 5181984
   }
 }
