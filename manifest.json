@@ -1,14 +1,14 @@
 {
   "demo": {
-    "version": "2.2.8",
-    "url": "https://raw.githubusercontent.com/HYPER-50/stockview-updates/main/stockview-demo-2.2.8.bin",
-    "sha256": "66d2368db9bc4f40ab66c9c541d65a223cb5f281dc8c2fb282df342e53d26cf1",
-    "size": 4958208
+    "version": "2.2.9",
+    "url": "https://raw.githubusercontent.com/HYPER-50/stockview-updates/main/stockview-demo-2.2.9.bin",
+    "sha256": "e4a67f2c58088fa9247865b0cfe457524dddeacf21eb46fef1e6ce5a05432edc",
+    "size": 4961920
   },
   "product": {
-    "version": "2.2.8",
-    "url": "https://raw.githubusercontent.com/HYPER-50/stockview-updates/main/stockview-product-2.2.8.bin",
-    "sha256": "15ff02144ba0fe5d6421a209fd9e09f4adb2a27704f23e9085251f16105116db",
-    "size": 4957936
+    "version": "2.2.9",
+    "url": "https://raw.githubusercontent.com/HYPER-50/stockview-updates/main/stockview-product-2.2.9.bin",
+    "sha256": "036aa0ff841b4e98e56f19ea25fd4df51749b7995681ebfc45f6dabd12db26ae",
+    "size": 4961664
   }
 }
